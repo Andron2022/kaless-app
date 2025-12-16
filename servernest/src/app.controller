@@ -1,0 +1,19 @@
+import {Controller, Get} from "@nestjs/common";
+import {App} from "./app.service";
+
+
+@Controller('/api')
+export class AppController {
+  
+  // делаем инъекцию сервиса(провайдера)
+  constructor(private appService: App) {}
+  // теперь нет нужды создавать объект класса App (за создание будет отвечать Nest). Мы просто пользуемся методом класса App внутри этого класса
+  
+  @Get('/users')
+  getUsers() {
+    // return [{id: 1, name: "uli"}]
+    return this.appService.getUsers();
+    
+  }
+
+}
