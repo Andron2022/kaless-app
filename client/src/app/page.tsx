@@ -1,6 +1,6 @@
 "use client";
 
-import IndexPage from "./main-index/page";
+import IndexPage from "@src/app/(home)/home-index/page";
 
 export default function Home() {
   return (
