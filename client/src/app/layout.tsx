@@ -2,9 +2,22 @@
 import "@assets/scss/bootstrap.scss";
 import "@assets/scss/app.scss";
 import "@assets/icons/font-icon.css";
-import Head from "next/head";
+// import Head from "next/head";
 import { ReactNode } from "react";
 import {Metadata} from "next";
+import { Inter, Playfair_Display } from "next/font/google";
+
+const fontSans = Inter({
+  subsets: ["latin", "cyrillic"],
+  variable: "--font-sans",
+  display: "swap",
+});
+
+const fontSerif = Playfair_Display({
+  subsets: ["latin", "cyrillic"],
+  variable: "--font-serif",
+  display: "swap",
+});
 
 export function generateViewport(): Record<string, string | number> {
   return {
@@ -29,7 +42,12 @@ interface LayoutProps {
 export default function Layout({ children }: LayoutProps) {
   return (
     <html lang="en">
-      <body>{children}</body>
+    <body>
+    {/*<p>*/}
+    {/*  {JSON.stringify(fontSans, null, 2)}*/}
+    {/*</p>*/}
+    {children}
+      </body>
     </html>
   );
 }

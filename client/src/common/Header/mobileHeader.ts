@@ -88,12 +88,12 @@ const Product = [
 ]
 
 const Portfolio = [
-    { id: "Portfolio2Columns", label: "Portfolio 2 Columns", link: "/portfolio" },
-    { id: "Portfolio3Columns", label: "Portfolio 3 Columns", link: "/portfolio-3-columns" },
-    { id: "Portfolio4Columns", label: "Portfolio 4 Columns", link: "/portfolio-4-columns" },
-    { id: "SinglePortfolioWithShop", label: "Single Portfolio With Shop", link: "/single-portfolio-with-shop" },
-    { id: "SinglePortfolioWithLookbook", label: "Single Portfolio With Lookbook", link: "/single-portfolio-with-lookbook" },
-    { id: "SinglePortfolioWithLookbook", label: "Single Portfolio With Lookbook", link: "/single-portfolio-with-lookbook" },
+    { id: "Portfolio2Columns", label: "Portfolio 2 Columns", link: "/portfolio-classic" },
+    { id: "Portfolio3Columns", label: "Portfolio 3 Columns", link: "/portfolio-classic-3-columns" },
+    { id: "Portfolio4Columns", label: "Portfolio 4 Columns", link: "/portfolio-classic-4-columns" },
+    { id: "SinglePortfolioWithShop", label: "Single Portfolio With Shop", link: "/single-portfolio-classic-with-shop" },
+    { id: "SinglePortfolioWithLookbook", label: "Single Portfolio With Lookbook", link: "/single-portfolio-classic-with-lookbook" },
+    { id: "SinglePortfolioWithLookbook", label: "Single Portfolio With Lookbook", link: "/single-portfolio-classic-with-lookbook" },
 ]
 const Blog = [
     { id: "Grid Layout", lable: "Grid Layout", link: "/blog-grid" },
@@ -109,11 +109,11 @@ const Blog = [
 
 const Lookbook = [
     { id: "Lookbook Slider", label: "Lookbook Slider", link: "/home-lookbook" },
-    { id: "Portfolio 3 Columns", label: "Portfolio 3 Columns", link: "/portfolio-3-columns" },
+    { id: "Portfolio 3 Columns", label: "Portfolio 3 Columns", link: "/portfolio-classic-3-columns" },
     { id: "Lookbook Section", label: "Lookbook Section", link: "/home-lookbook-collection" },
     { id: "Lookbook instagram", label: "Lookbook instagram", link: "/home-default" },
     { id: "Lookbook in product", label: "Lookbook in product", link: "/product-detail-description-with-lookbook" },
-    { id: "Lookbook in portfolio post", label: "Lookbook in portfolio post", link: "/single-portfolio-with-lookbook" },
+    { id: "Lookbook in portfolio-classic post", label: "Lookbook in portfolio-classic post", link: "/single-portfolio-classic-with-lookbook" },
     { id: "Lookbook in page", label: "Lookbook in page", link: "/lookbook-in-page" },
 ]
 

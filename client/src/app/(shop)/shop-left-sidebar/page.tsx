@@ -1,4 +1,4 @@
-import  React from "react";
+import React from "react";
 import ShopNavbar from "@src/commonsections/ShopNavbar";
 import WomenColting from "@src/commonsections/WomenCloting";
 import FilterTab from "@app/(shop)/shop-left-sidebar/FilterTab";

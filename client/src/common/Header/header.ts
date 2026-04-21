@@ -425,12 +425,12 @@ const ProductFeatures = [
 ]
 
 const Portfolio = [
-    { id: "Portfolio 2 Columns", label: "Portfolio 2 Columns", link: "/portfolio" },
-    { id: "Portfolio 3 Columns", label: "Portfolio 3 Columns", link: "/portfolio-3-columns" },
-    { id: "Portfolio 4 Columns", label: "Portfolio 4 Columns", link: "/portfolio-4-columns" },
-    { id: "Single Portfolio With Shop", label: "Single Portfolio With Shop", link: "/single-portfolio-with-shop" },
-    { id: "Single Portfolio With Lookbook", label: "Single Portfolio With Lookbook", link: "/single-portfolio-with-lookbook" },
-    { id: "Portfolio With Instagram Shop", label: "Portfolio With Instagram Shop", link: "/single-portfolio-with-instagram-shop" },
+    { id: "Portfolio 2 Columns", label: "Portfolio 2 Columns", link: "/portfolio-classic" },
+    { id: "Portfolio 3 Columns", label: "Portfolio 3 Columns", link: "/portfolio-classic-3-columns" },
+    { id: "Portfolio 4 Columns", label: "Portfolio 4 Columns", link: "/portfolio-classic-4-columns" },
+    { id: "Single Portfolio With Shop", label: "Single Portfolio With Shop", link: "/single-portfolio-classic-with-shop" },
+    { id: "Single Portfolio With Lookbook", label: "Single Portfolio With Lookbook", link: "/single-portfolio-classic-with-lookbook" },
+    { id: "Portfolio With Instagram Shop", label: "Portfolio With Instagram Shop", link: "/single-portfolio-classic-with-instagram-shop" },
 ]
 
 const Lookbook = [
@@ -439,7 +439,7 @@ const Lookbook = [
     { id: "Lookbook instagram", lable: "Lookbook instagram", link: "/" },
     { id: "Lookbook in product", lable: "Lookbook in product", link: "/product-detail-description-with-lookbook" },
     { id: "Lookbook in blog post", lable: "Lookbook in blog post", link: "/blog-post-with-lookbook" },
-    { id: "Lookbook in portfolio post", lable: "Lookbook in portfolio post", link: "/single-portfolio-with-lookbook" },
+    { id: "Lookbook in portfolio-classic post", lable: "Lookbook in portfolio-classic post", link: "/single-portfolio-classic-with-lookbook" },
     { id: "Lookbook in page", lable: "Lookbook in page", link: "/lookbook-in-page" },
 ]
 

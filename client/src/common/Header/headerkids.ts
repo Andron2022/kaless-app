@@ -125,7 +125,7 @@ const Lookbook = [
     { id: "Lookbook instagram", lable: "Lookbook instagram", link: "/" },
     { id: "Lookbook in product", lable: "Lookbook in product", link: "/product-detail-description-with-lookbook" },
     { id: "Lookbook in blog post", lable: "Lookbook in blog post", link: "/blog-post-with-lookbook" },
-    { id: "Lookbook in portfolio post", lable: "Lookbook in portfolio post", link: "/single-portfolio-with-lookbook" },
+    { id: "Lookbook in portfolio-classic post", lable: "Lookbook in portfolio-classic post", link: "/single-portfolio-classic-with-lookbook" },
     { id: "Lookbook in page", lable: "Lookbook in page", link: "/lookbook-in-page" },
 ]
 const Blog = [
